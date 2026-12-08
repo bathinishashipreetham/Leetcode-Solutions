@@ -190,6 +190,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -227,6 +228,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 ## Two Pointers
 |  |
 | ------- |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -252,6 +254,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Greedy
 |  |
 | ------- |
