@@ -180,6 +180,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -255,4 +256,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
