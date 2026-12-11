@@ -200,6 +200,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -237,6 +238,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
