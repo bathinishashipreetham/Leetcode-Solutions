@@ -184,6 +184,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2256-minimum-average-difference](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +221,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
@@ -271,6 +273,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -284,4 +287,5 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
