@@ -180,6 +180,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -269,6 +270,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Greedy
 |  |
@@ -289,4 +291,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
