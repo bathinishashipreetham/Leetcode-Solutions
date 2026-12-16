@@ -301,4 +301,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
