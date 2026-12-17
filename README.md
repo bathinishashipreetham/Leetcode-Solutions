@@ -188,6 +188,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2301-match-substring-after-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -308,4 +309,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [0181-employees-earning-more-than-their-managers](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0584-find-customer-referee](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0620-not-boring-movies) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
