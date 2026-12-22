@@ -198,6 +198,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -209,6 +210,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -233,6 +235,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
@@ -291,6 +294,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -331,4 +335,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
