@@ -219,6 +219,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -226,6 +227,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -313,6 +315,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
@@ -347,4 +350,8 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
