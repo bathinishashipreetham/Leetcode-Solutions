@@ -191,6 +191,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -200,6 +201,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2295-replace-elements-in-an-array](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -241,6 +243,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [1202-smallest-string-with-swaps](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
 |  |
 | ------- |
@@ -272,6 +275,7 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Eulerian Circuit
 |  |
 | ------- |
