@@ -376,4 +376,12 @@ Build the algorithmic depth of a top-tier Software Engineer and the distributed 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/bathinishashipreetham/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
